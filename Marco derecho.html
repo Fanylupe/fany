@@ -1,0 +1,138 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Inteligencia Artificial</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(-45deg,#020617,#0f172a,#172554,#020617);
+background-size:400% 400%;
+animation:fondo 12s ease infinite;
+color:white;
+padding:25px;
+overflow-x:hidden;
+}
+@keyframes fondo{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+.panel{
+max-width:1200px;
+margin:auto;
+background:rgba(255,255,255,.04);
+backdrop-filter:blur(15px);
+border:1px solid rgba(0,255,255,.3);
+border-radius:25px;
+padding:25px;
+box-shadow:0 0 35px rgba(0,255,255,.3);
+}
+.banner{
+position:relative;
+height:450px;
+overflow:hidden;
+border-radius:20px;
+box-shadow:0 0 30px #00ffff;
+}
+.banner img{
+width:100%;
+height:100%;
+object-fit:cover;
+animation:zoom 12s infinite alternate;
+}
+@keyframes zoom{
+from{transform:scale(1);}
+to{transform:scale(1.12);}
+}
+.capa{
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(to top,rgba(0,0,0,.9),rgba(0,255,255,.05));
+}
+.texto{
+position:absolute;
+bottom:35px;
+left:35px;
+z-index:2;
+}
+.texto h1{
+font-size:60px;
+color:#00ffff;
+text-shadow:0 0 15px #00ffff,0 0 30px #00ffff;
+}
+.texto p{
+font-size:22px;
+margin-top:10px;
+}
+.tarjetas{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+margin-top:25px;
+}
+.tarjeta{
+background:rgba(255,255,255,.05);
+border:1px solid rgba(0,255,255,.2);
+border-radius:20px;
+padding:25px;
+transition:.4s;
+}
+.tarjeta:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00ffff;
+}
+.tarjeta h2{
+color:#00ffff;
+margin-bottom:15px;
+font-size:24px;
+}
+.tarjeta p{
+line-height:1.7;
+font-size:17px;
+}
+.frase{
+margin-top:25px;
+padding:25px;
+text-align:center;
+font-size:24px;
+border-radius:20px;
+background:rgba(0,255,255,.08);
+border:1px solid rgba(0,255,255,.2);
+box-shadow:0 0 20px rgba(0,255,255,.2);
+}
+</style>
+</head>
+<body>
+<div class="panel">
+<div class="banner">
+<img src="inteligencia1.jpg">
+<div class="capa"></div>
+<div class="texto">
+<h1>INTELIGENCIA ARTIFICIAL</h1>
+<p>La tecnología que está transformando el mundo</p>
+</div>
+</div>
+<div class="tarjetas">
+<div class="tarjeta">
+<h2>¿Qué es la IA?</h2>
+<p>La Inteligencia Artificial es una rama de la informática que permite a las máquinas aprender, analizar datos y tomar decisiones de manera similar a los seres humanos.</p>
+</div>
+<div class="tarjeta">
+<h2>Importancia</h2>
+<p>La IA está revolucionando sectores como la medicina, la educación, la seguridad, la industria y el entretenimiento, mejorando procesos y resolviendo problemas complejos.</p>
+</div>
+<div class="tarjeta">
+<h2>Impacto Actual</h2>
+<p>Actualmente se encuentra presente en asistentes virtuales, traductores, redes sociales, videojuegos, vehículos inteligentes y muchas aplicaciones de uso cotidiano.</p>
+</div>
+</div>
+<div class="frase">
+"El futuro pertenece a quienes comprenden y utilizan la Inteligencia Artificial."
+</div>
+</div>
+</body>
+</html>

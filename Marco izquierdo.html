@@ -1,0 +1,100 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Menú IA</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+height:100vh;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(180deg,#030712,#0f172a,#020617);
+padding:20px;
+overflow:hidden;
+}
+body::before{
+content:"";
+position:absolute;
+width:300px;
+height:300px;
+background:#00ffff;
+filter:blur(150px);
+opacity:.15;
+top:-100px;
+left:-100px;
+}
+body::after{
+content:"";
+position:absolute;
+width:250px;
+height:250px;
+background:#2563eb;
+filter:blur(120px);
+opacity:.15;
+bottom:-80px;
+right:-80px;
+}
+.logo{
+position:relative;
+text-align:center;
+margin-bottom:30px;
+z-index:1;
+}
+.logo h1{
+color:#fff;
+font-size:32px;
+letter-spacing:3px;
+text-shadow:0 0 10px #00ffff,0 0 20px #00ffff,0 0 40px #00ffff;
+}
+.logo p{
+color:#cbd5e1;
+font-size:14px;
+margin-top:5px;
+}
+.btn{
+display:block;
+width:100%;
+padding:16px;
+margin:12px 0;
+text-decoration:none;
+text-align:center;
+font-size:16px;
+font-weight:bold;
+color:#fff;
+border:1px solid rgba(0,255,255,.5);
+border-radius:15px;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(8px);
+box-shadow:0 0 15px rgba(0,255,255,.2);
+transition:.3s;
+position:relative;
+z-index:1;
+}
+.btn:hover{
+transform:translateX(10px);
+background:#00ffff;
+color:#000;
+box-shadow:0 0 20px #00ffff,0 0 40px #00ffff;
+}
+.footer{
+position:relative;
+margin-top:25px;
+text-align:center;
+color:#94a3b8;
+font-size:12px;
+z-index:1;
+}
+</style>
+</head>
+<body>
+<div class="logo">
+<h1>IA FUTURE</h1>
+<p>Tecnología que transforma el mundo</p>
+</div>
+<a href="Marco derecho.html" target="derecho" class="btn">Inicio</a>
+<a href="contenido.html" target="derecho" class="btn">¿Qué es la IA?</a>
+<a href="aplicaciones.html" target="derecho" class="btn">Aplicaciones</a>
+<a href="futuro.html" target="derecho" class="btn">Futuro de la IA</a>
+<div class="footer">
+</div>
+</body>
+</html>

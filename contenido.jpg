@@ -1,0 +1,93 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>¿Qué es la IA?</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Segoe UI',sans-serif;
+background:#0f172a;
+color:white;
+padding:40px;
+}
+.contenedor{
+max-width:1100px;
+margin:auto;
+}
+h1{
+color:#00ffff;
+font-size:48px;
+margin-bottom:30px;
+border-bottom:2px solid #00ffff;
+padding-bottom:10px;
+}
+.principal{
+display:flex;
+gap:30px;
+align-items:center;
+margin-bottom:40px;
+}
+.imagen{
+width:350px;
+height:220px;
+overflow:hidden;
+border-radius:15px;
+box-shadow:0 0 20px rgba(0,255,255,.4);
+}
+.imagen img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.5s;
+}
+.imagen:hover img{
+transform:scale(1.08);
+}
+.texto{
+flex:1;
+font-size:18px;
+line-height:1.9;
+}
+.seccion{
+margin-top:20px;
+padding:25px;
+background:rgba(255,255,255,.03);
+border-left:4px solid #00ffff;
+}
+.seccion h2{
+color:#00ffff;
+margin-bottom:15px;
+}
+ul{
+margin-left:25px;
+line-height:2;
+font-size:17px;
+}
+</style>
+</head>
+<body>
+<div class="contenedor">
+<h1>¿QUÉ ES LA INTELIGENCIA ARTIFICIAL?</h1>
+<div class="principal">
+<div class="imagen">
+<img src="inteligencia2.jpg">
+</div>
+<div class="texto">
+La Inteligencia Artificial (IA) es una rama de la informática que desarrolla sistemas capaces de realizar tareas que normalmente requieren inteligencia humana. Estas tareas incluyen aprender, analizar información, reconocer patrones, resolver problemas y tomar decisiones.
+<br><br>
+Actualmente la IA está presente en aplicaciones móviles, asistentes virtuales, medicina, educación, videojuegos y muchas otras áreas que forman parte de nuestra vida cotidiana.
+</div>
+</div>
+<div class="seccion">
+<h2>Características principales</h2>
+<ul>
+<li>Aprendizaje automático mediante datos.</li>
+<li>Reconocimiento de voz e imágenes.</li>
+<li>Análisis rápido de grandes cantidades de información.</li>
+<li>Automatización de procesos complejos.</li>
+<li>Capacidad para mejorar su rendimiento con el tiempo.</li>
+</ul>
+</div>
+</div>
+</body>
+</html>
